@@ -68,8 +68,6 @@ Evaluación: porcentaje de citas verificadas, respuestas con cita correcta, y re
 
 **Código, pipeline RAG y benchmarks: GNU Affero General Public License v3.0 (AGPLv3).** Ver `LICENSE`.
 
-Elegida a propósito: es código abierto, pero si alguien modifica el proyecto y lo ofrece en línea como servicio, tiene que publicar su código. Eso protege que el proyecto siga abierto aunque después se rente su uso.
-
 Los textos legales son oficiales y se citan con su fuente. Los pesos del modelo adaptado heredan la licencia del modelo base que se elija; eso se indicará en el repo cuando se publique el primer adaptador. No todo el proyecto es AGPL: el código sí, los pesos según su base.
 
 ## Donaciones en bitcoin

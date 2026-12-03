@@ -42,6 +42,12 @@ Repo público, licencia AGPLv3 para el código, README, plan y reglas del corpus
 - Entrenar solo el formato: citar, resumir el artículo, decir que no sabe.
 - Entrenamiento en Colab con T4 gratis, o en GPU dedicada si se consigue (se está buscando una A100 80GB para este proyecto).
 - Publicar el adaptador con su ficha: base, datos, hiperparámetros y evaluación.
+- Objetivo de acceso: publicar también una versión cuantizada en 4 bits (1B–3B) que corra con 4 GB de VRAM, en GPU de 2014 en adelante, con respaldo por CPU. Solo texto.
+
+### Fase 5 — Skills de documentos
+
+- El modelo genera texto con su cita; las skills lo convierten en PDF, documento de texto, presentación u hoja de cálculo, con plantillas.
+- Son código e instrucciones, no peso del  modelo, y corren en CPU. No generan imágenes.
 
 ## Hardware
 

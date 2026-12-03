@@ -13,6 +13,7 @@ Un sistema RAG + fine-tune para responder preguntas sobre derecho salvadoreño c
 1. **Corpus legal** — textos oficiales, divididos por artículo, con metadatos: ley, decreto, artículo, fecha y reforma vigente.
 2. **RAG por artículo** — la respuesta se genera a partir de los fragmentos recuperados, no de memoria. Si algo no está en el corpus, el modelo debe decirlo.
 3. **Fine-tune QLoRA** — un modelo pequeño en español (3B–8B) entrenado solo para el formato: responder en español, citar, y no inventar artículos.
+4. **Modelo cuantizado** — versión en 4 bits (1B–3B) para correr con 4 GB de VRAM, en GPU de 2014 en adelante, con respaldo por CPU. Solo texto: el modelo genera la respuesta con su cita, no imágenes.
 
 Entrenar desde cero no es el plan. Memorizar leyes en los pesos es la forma más segura de inventar citas. Por eso: **RAG para los hechos, fine-tune para la forma.**
 
@@ -63,6 +64,12 @@ Respuesta con cita: ley, artículo, decreto y fecha
 ```
 
 Evaluación: porcentaje de citas verificadas, respuestas con cita correcta, y respuestas que se niegan correctamente cuando el tema no está en el corpus. Un modelo que inventa un artículo es un fallo, no un acierto parcial.
+
+
+## Documentos
+
+El modelo genera texto con su cita. Las skills de documentos convierten ese texto en PDF, documento de texto, presentación u hoja de cálculo, con plantillas. Son código e instrucciones, no peso del modelo, y corren en CPU.
+
 
 ## Licencia
 
